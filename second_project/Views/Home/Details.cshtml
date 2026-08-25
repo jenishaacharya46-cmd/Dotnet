@@ -1,0 +1,65 @@
+@model second_project.Models.Product
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 50px;
+        }
+
+        .product-card {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .product-card h1 {
+            margin-bottom: 20px;
+        }
+
+        .product-info {
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="product-card">
+
+    <h1>@Model.Name</h1>
+
+    <div class="product-info">
+        <strong>Product ID:</strong>
+        @Model.ProductId
+    </div>
+
+    <div class="product-info">
+        <strong>Product Name:</strong>
+        @Model.Name
+    </div>
+
+    <div class="product-info">
+        <strong>Price:</strong>
+        <span class="price">Rs. @Model.Price</span>
+    </div>
+
+</div>
+
+</body>
+</html>
