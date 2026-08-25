@@ -31,7 +31,7 @@ public class HomeController : Controller
         product.ProductId = 1;
         product.Name = "Vanilla Ice Cream + French Fries";
         product.Price = 320;
-            
+            hellos
     
         
         return View(product);
