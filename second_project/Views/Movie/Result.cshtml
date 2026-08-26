@@ -1,0 +1,19 @@
+@model second_project.Models.Movie
+<h1>
+    Movie Added Sucessfully!
+</h1>
+
+<h2>
+    MOdel Title
+</h2>
+<p>
+    Genre:@Model.Genre
+</p>
+
+<p>
+    Rating:@Model.Rating
+</p>
+
+<a asp-controller="Movie" asp-action="Add">
+    Add Movie
+</a>

@@ -94,3 +94,4 @@
 /Users/jenishaacharya/RiderProjects/WebApplication2/second_project/obj/Debug/net9.0/second_project.pdb
 /Users/jenishaacharya/RiderProjects/WebApplication2/second_project/obj/Debug/net9.0/second_project.genruntimeconfig.cache
 /Users/jenishaacharya/RiderProjects/WebApplication2/second_project/obj/Debug/net9.0/ref/second_project.dll
+/Users/jenishaacharya/RiderProjects/WebApplication2/second_project/obj/Debug/net9.0/second_project.sourcelink.json
